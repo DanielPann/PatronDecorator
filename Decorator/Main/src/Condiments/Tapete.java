@@ -9,10 +9,12 @@ public class Tapete extends VehiculoDecorator {
         this.vehiculo = vehiculo;
     }
 
+    @Override
     public String getDescripcion(){
         return vehiculo.getDescripcion() + ", Tapete";
     }
 
+    @Override
     public double cost() {
         return 23 + vehiculo.cost();
     }
